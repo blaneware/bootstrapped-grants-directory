@@ -1,0 +1,40 @@
+# Open Ledger
+
+A minimalist public directory of bootstrapped grants, pitch competitions, and startup credits, sorted by deadline.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
+
+Set `NEXT_PUBLIC_SITE_URL` to the public origin before a production build so canonical tags, the sitemap, and robots.txt use that address. Local runs fall back to `http://127.0.0.1:3000`.
+
+Local form submissions use PGlite and are stored in `.pglite/`. When `DATABASE_URL` is set, the same code writes to Postgres.
+
+## Update the catalog
+
+Program records live in `data/programs.json`. Partner links and the disclosure live in `data/partners.json`.
+
+```bash
+npm run validate:data
+```
+
+Rules for edits:
+
+- Use the organizer's official page.
+- Do not invent a deadline. If the page does not state one, mark the program rolling, paused, or unconfirmed.
+- Record the date you checked the page in `lastVerified`.
+- Keep retired programs only when the listing clearly says they are retired.
+
+## Pages
+
+- `/` directory with search and filters
+- `/programs/[slug]` program detail
+- `/type/[type]` program-type landing pages
+- `/eligibility/[tag]` eligibility landing pages
+- `/deadlines/closing-this-week`, `/deadlines/closing-this-month`, `/deadlines/rolling`
+- `/submit` and `/sponsor` forms, stored through `/api/inquiries`

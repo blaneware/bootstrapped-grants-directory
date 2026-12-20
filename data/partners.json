@@ -1,0 +1,26 @@
+{
+  "disclosure": "Some Founder Stack links may be partner or affiliate links. If you sign up through one, Open Ledger may earn a referral fee. That does not change the price you pay, and partnerships do not affect which programs appear in the directory or how they are ranked. Partner URLs are configured in this file so they can be updated without changing page copy.",
+  "partners": [
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "blurb": "Business banking built for startups and small companies.",
+      "url": "https://mercury.com",
+      "cta": "Visit Mercury"
+    },
+    {
+      "id": "gusto",
+      "name": "Gusto",
+      "blurb": "Payroll, benefits, and HR for small teams.",
+      "url": "https://gusto.com",
+      "cta": "Visit Gusto"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "blurb": "Storefront, checkout, and payments for product businesses.",
+      "url": "https://www.shopify.com",
+      "cta": "Visit Shopify"
+    }
+  ]
+}
