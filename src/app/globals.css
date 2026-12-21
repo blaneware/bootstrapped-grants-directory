@@ -175,6 +175,17 @@ legend { width: 100%; margin-bottom: 0.35rem; color: var(--muted); font-size: 0.
 .result-count, .empty { color: var(--muted); }
 
 .founder-stack { padding: 1.3rem; }
+.launch-card {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1.1rem 0 0.4rem;
+  padding: 1rem 1.05rem 1.05rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.launch-card h3 { margin: 0; }
+.launch-card p { margin: 0; }
+.launch-card .button { justify-self: start; margin-top: 0.2rem; }
 .partner-list { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.7rem; }
 .partner-list a {
   display: grid;
@@ -185,6 +196,12 @@ legend { width: 100%; margin-bottom: 0.35rem; color: var(--muted); font-size: 0.
 }
 .partner-list em { font-style: normal; color: var(--accent); }
 .disclosure { font-size: 0.92rem; }
+.footer-disclosure {
+  margin: 1.4rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}
 
 .detail-layout {
   display: grid;
