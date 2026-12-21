@@ -11,7 +11,7 @@ npm run dev
 
 Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
-Set `NEXT_PUBLIC_SITE_URL` to the public origin before a production build so canonical tags, the sitemap, and robots.txt use that address. Local runs fall back to `http://127.0.0.1:3000`.
+Canonical tags, the sitemap, and robots.txt use `https://witty-heron-7449.apps.grok.bot`. Set `NEXT_PUBLIC_SITE_URL` only when you need a different public origin.
 
 Local form submissions use PGlite and are stored in `.pglite/`. When `DATABASE_URL` is set, the same code writes to Postgres.
 
