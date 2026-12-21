@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { ProgramList } from "@/components/ProgramList";
 import { ELIGIBILITY_LABELS, ELIGIBILITY_SLUGS } from "@/lib/labels";
 import { getPrograms } from "@/lib/programs";
+import { siteName } from "@/lib/site";
+import { socialTags } from "@/lib/social";
 
 export const dynamic = "force-dynamic";
 
@@ -12,10 +14,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { tag } = await params;
   const key = ELIGIBILITY_SLUGS[tag];
   if (!key) return { title: "Eligibility" };
+  const title = `${ELIGIBILITY_LABELS[key]} funding`;
+  const description = `Grants, pitch competitions, and startup credits tagged ${ELIGIBILITY_LABELS[key].toLowerCase()}.`;
   return {
-    title: `${ELIGIBILITY_LABELS[key]} funding`,
-    description: `Grants, pitch competitions, and startup credits tagged ${ELIGIBILITY_LABELS[key].toLowerCase()}.`,
+    title,
+    description,
     alternates: { canonical: `/eligibility/${tag}` },
+    ...socialTags(`${title} · ${siteName}`, description, `/eligibility/${tag}`),
   };
 }
 

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { ProgramList } from "@/components/ProgramList";
 import { DEADLINE_VIEWS } from "@/lib/labels";
 import { getPrograms } from "@/lib/programs";
+import { siteName } from "@/lib/site";
+import { socialTags } from "@/lib/social";
 
 export const dynamic = "force-dynamic";
 
@@ -17,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: view.title,
     description: view.description,
     alternates: { canonical: `/deadlines/${status}` },
+    ...socialTags(`${view.title} · ${siteName}`, view.description, `/deadlines/${status}`),
   };
 }
 

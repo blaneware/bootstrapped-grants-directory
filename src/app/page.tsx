@@ -4,12 +4,18 @@ import { Directory } from "@/components/Directory";
 import { FounderStack } from "@/components/FounderStack";
 import { ProgramCard } from "@/components/ProgramCard";
 import { catalogUpdated, getPrograms } from "@/lib/programs";
-import { siteUrl } from "@/lib/site";
+import { siteDescription, siteName, siteUrl } from "@/lib/site";
+import { socialTags } from "@/lib/social";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
+  ...socialTags(
+    `${siteName} · Bootstrapped grants, pitch competitions, and startup credits`,
+    siteDescription,
+    "/",
+  ),
 };
 
 export default function HomePage() {

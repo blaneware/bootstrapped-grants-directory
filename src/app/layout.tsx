@@ -3,6 +3,7 @@ import { Fraunces, Source_Sans_3 } from "next/font/google";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { siteDescription, siteName, siteUrl } from "@/lib/site";
+import { socialTags } from "@/lib/social";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -22,11 +23,11 @@ export const metadata: Metadata = {
     template: `%s · ${siteName}`,
   },
   description: siteDescription,
-  openGraph: {
-    title: siteName,
-    description: siteDescription,
-    type: "website",
-  },
+  ...socialTags(
+    `${siteName} · Bootstrapped grants, pitch competitions, and startup credits`,
+    siteDescription,
+    "/",
+  ),
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

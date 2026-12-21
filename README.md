@@ -38,3 +38,4 @@ Rules for edits:
 - `/eligibility/[tag]` eligibility landing pages
 - `/deadlines/closing-this-week`, `/deadlines/closing-this-month`, `/deadlines/rolling`
 - `/submit` and `/sponsor` forms, stored through `/api/inquiries`
+- `/og-image.png` social preview used by Open Graph and X card tags
