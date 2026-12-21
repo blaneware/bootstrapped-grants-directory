@@ -12,7 +12,10 @@
       "awardLabel": "Three $15,000 grants each month; three $75,000 year-end grants",
       "awardMax": 75000,
       "valueTier": "25k-100k",
-      "eligibility": ["bootstrapped", "women-minority-veteran"],
+      "eligibility": [
+        "bootstrapped",
+        "women-minority-veteran"
+      ],
       "eligibilitySummary": "Women 18 or older whose business is at least 50% women-owned and based in the United States or Canada. Idea-stage, pre-revenue, and revenue-generating businesses can apply. A $15 application fee applies, with a fee waiver available on request.",
       "summary": "Monthly non-dilutive grants for women-owned businesses. One application is considered for the monthly Amber Grant, the Startup Grant, and that month's business-category grant.",
       "deadlineKind": "monthly",
@@ -33,7 +36,10 @@
       "awardLabel": "Up to $4,000",
       "awardMax": 4000,
       "valueTier": "under-5k",
-      "eligibility": ["us-small-business", "bootstrapped"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
       "eligibilitySummary": "Applicants must be NASE members in good standing. Annual, Veteran, and Gold members may apply immediately. Monthly members must wait 90 days. Funds cannot pay existing debt or rent or mortgage.",
       "summary": "Member grant for self-employed people and micro-businesses, reviewed four times a year. Applications can be submitted at any time and are grouped by the quarter in which they are completed.",
       "deadlineKind": "quarterly",
@@ -54,7 +60,11 @@
       "awardLabel": "$500 monthly grant; Fellows are considered for a $2,500 year-end grant",
       "awardMax": 2500,
       "valueTier": "under-5k",
-      "eligibility": ["us-small-business", "bootstrapped", "women-minority-veteran"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped",
+        "women-minority-veteran"
+      ],
       "eligibilitySummary": "Applicants must reside in the United States. The program is aimed at underrepresented and overlooked small business owners. Nonprofits are not accepted. A $19 application fee applies.",
       "summary": "Each month one US business owner is selected as a Freed Fellow and receives a $500 no-strings-attached grant, feedback, and community access. Fellows are also considered for a $2,500 year-end grant.",
       "deadlineKind": "rolling",
@@ -75,7 +85,10 @@
       "awardLabel": "$3,500 current grant",
       "awardMax": 3500,
       "valueTier": "under-5k",
-      "eligibility": ["bootstrapped", "women-minority-veteran"],
+      "eligibility": [
+        "bootstrapped",
+        "women-minority-veteran"
+      ],
       "eligibilitySummary": "Galaxy of Stars describes the grant as funding for women and minority business owners at any stage, including people who are thinking about starting a business. The grant page does not state a residency rule. Free to apply.",
       "summary": "A short application for a $3,500 grant from Hidden Star, a 501(c)(3) that supports women and minority business owners. Past awards listed on the page have varied in amount.",
       "deadlineKind": "fixed",
@@ -96,7 +109,11 @@
       "awardLabel": "Three $10,000 equity-free grants",
       "awardMax": 10000,
       "valueTier": "5k-25k",
-      "eligibility": ["us-small-business", "bootstrapped", "women-minority-veteran"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped",
+        "women-minority-veteran"
+      ],
       "eligibilitySummary": "US-registered CPG businesses in beauty, food, beverage, pet, tech goods, or home goods, with at least 51% women ownership, annual revenue over $50,000 and no more than $1 million, and at least one full year of revenue. Founders must be 18 or older.",
       "summary": "Equity-free grants for women-led consumer brands. Winners also receive group office hours and visibility on Makers Mindset platforms. Funds are for marketing, manufacturing, or research and development.",
       "deadlineKind": "fixed",
@@ -119,7 +136,11 @@
       "awardLabel": "$5,000 to $35,000, reimbursed after approved spending",
       "awardMax": 35000,
       "valueTier": "25k-100k",
-      "eligibility": ["us-small-business", "bootstrapped", "state-local"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped",
+        "state-local"
+      ],
       "eligibilitySummary": "For-profit microenterprises with five or fewer employees, including the owner, operating in Ulster County. Applicants need a 10% cash match, SAM.gov registration, and either a plan to create a full-time job for a low- or moderate-income person or an owner who qualifies as low- or moderate-income under HUD limits.",
       "summary": "Local CDBG-funded grant for Ulster County microenterprises. Half of the funding is set aside for startups. Recipients spend first and submit receipts for reimbursement. Free entrepreneur training is required.",
       "deadlineKind": "fixed",
@@ -141,7 +162,11 @@
       "awardLabel": "$3,000 to $15,000, reimbursed after approved spending",
       "awardMax": 15000,
       "valueTier": "5k-25k",
-      "eligibility": ["us-small-business", "bootstrapped", "state-local"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped",
+        "state-local"
+      ],
       "eligibilitySummary": "Business must be located in Daggett County, and funds must be used there. Applicants provide a cash match of 10% to 30%, a Utah letter of good standing, and a business license if state law requires one. Nonprofits are ineligible. Funds cannot cover payroll, utilities, or administrative costs.",
       "summary": "County reimbursement grant for projects tied to economic growth, infrastructure, recruitment, or expansion. Projects must be completed by August 31, 2027.",
       "deadlineKind": "fixed",
@@ -164,7 +189,10 @@
       "awardLabel": "$7,500 cash plus a $1,000 Halstead gift card; finalists receive $1,000 cash",
       "awardMax": 7500,
       "valueTier": "5k-25k",
-      "eligibility": ["us-small-business", "bootstrapped"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
       "eligibilitySummary": "For emerging silver jewelry businesses started within the last five years. Applicants must be pursuing jewelry full time, with a line aimed at a national or broad regional market. US residents and permanent residents who plan to keep the business in the US may apply. International applicants are not accepted. A person may apply at most three times.",
       "summary": "Annual business-plan grant for new silver jewelry designers. Applicants answer 15 business questions and submit a design portfolio. The official page says the deadline is May 1st and names the 2027 Halstead Grant.",
       "deadlineKind": "fixed",
@@ -185,7 +213,11 @@
       "awardLabel": "$2,000",
       "awardMax": 2000,
       "valueTier": "under-5k",
-      "eligibility": ["us-small-business", "bootstrapped", "state-local"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped",
+        "state-local"
+      ],
       "eligibilitySummary": "For-profit, independently owned small businesses with a brick-and-mortar location in the city of Los Angeles, open at least six months, no more than three locations, fewer than 50 employees per location, and 2025 revenue of $3 million or less per location. DoorDash says it prioritizes businesses on its platform. Nonprofits are not eligible.",
       "summary": "Preparedness grants for Los Angeles small businesses facing forecast winter storms. Hello Alice's opportunities index still listed the grant as accepting applications on December 20, 2026, but the grant page itself shows two different close dates.",
       "deadlineKind": "none",
@@ -206,7 +238,10 @@
       "awardLabel": "Phase I budget guideline $335,937; Phase II guideline $2,239,578",
       "awardMax": 2239578,
       "valueTier": "100k-plus",
-      "eligibility": ["us-small-business", "bootstrapped"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
       "eligibilitySummary": "For eligible US small business concerns doing health-related research and development. NIH states that it takes no ownership of the company. STTR requires a partnership with a nonprofit research institution. Institute budget limits can be higher than the standard guideline.",
       "summary": "Non-dilutive federal R&D funding. Parent SBIR and STTR announcements accept applications three times a year. The next standard due date after December 20, 2026 is January 5, 2027.",
       "deadlineKind": "fixed",
@@ -229,7 +264,10 @@
       "awardLabel": "Up to $2 million for R&D; NSF takes no equity",
       "awardMax": 2000000,
       "valueTier": "100k-plus",
-      "eligibility": ["us-small-business", "bootstrapped"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
       "eligibilitySummary": "For startups and small businesses developing high-risk technologies with commercial potential. NSF states that it takes no equity and awardees keep ownership of the company and intellectual property. A Project Pitch invitation is required before a full proposal.",
       "summary": "America's Seed Fund powered by NSF. The November 4, 2026 full-proposal deadline has passed. The next published full-proposal deadline is March 4, 2027.",
       "deadlineKind": "fixed",
@@ -251,7 +289,10 @@
       "awardLabel": "Founders tier: start with $1,000, up to $5,000. Portfolio tier: up to $200,000",
       "awardMax": 200000,
       "valueTier": "100k-plus",
-      "eligibility": ["bootstrapped", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "global"
+      ],
       "eligibilitySummary": "Pre-Series B startups founded in the last 10 years, with an AWS account on a paid-tier plan. The Founders tier is for self-funded startups and can be applied for directly. The Portfolio tier requires an Org ID from an Activate Provider. AWS China Regions are not eligible for this program.",
       "summary": "Rolling cloud-credit program. Bootstrapped and self-funded startups apply to Activate Founders. Larger credit packages require a participating accelerator, investor, or startup organization.",
       "deadlineKind": "rolling",
@@ -273,7 +314,9 @@
       "awardLabel": "Start tier: up to $2,000. Scale and Scale AI: $200,000 to $350,000",
       "awardMax": 350000,
       "valueTier": "100k-plus",
-      "eligibility": ["global"],
+      "eligibility": [
+        "global"
+      ],
       "eligibilitySummary": "The Start tier is for startups founded in the past two years, with a working MVP, a clear business model, and plans to seek venture funding soon. Scale tiers require verifiable pre-seed to Series A funding. Nonprofits, agencies, and consultancies are not accepted. This program is not listed as bootstrapped-only.",
       "summary": "Rolling Google Cloud credit program. Higher tiers require venture funding. Credits cover eligible first-party Google Cloud products.",
       "deadlineKind": "rolling",
@@ -295,7 +338,10 @@
       "awardLabel": "Up to $150,000 in Startup credits over time; Investor Network startups may unlock more",
       "awardMax": 150000,
       "valueTier": "100k-plus",
-      "eligibility": ["bootstrapped", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "global"
+      ],
       "eligibilitySummary": "Privately held, for-profit software companies that own their product, headquartered where Azure is available, and not yet at Series C. Startups can apply without an investor referral code. Investor Network codes can unlock higher benefits. Agencies, consultancies, and crypto mining are excluded.",
       "summary": "Rolling Azure credit program, formerly associated with Founders Hub. Credits increase as the startup meets verification and usage milestones.",
       "deadlineKind": "rolling",
@@ -316,7 +362,10 @@
       "awardLabel": "$10,000 for bootstrapped or self-funded startups; up to $350,000 at higher tiers",
       "awardMax": 350000,
       "valueTier": "100k-plus",
-      "eligibility": ["bootstrapped", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "global"
+      ],
       "eligibilitySummary": "Incorporated within the last 10 years, building a technology product, with a public website, a public social presence, and a business email on the company domain. The $10,000 tier is for bootstrapped or self-funded startups and companies with under $1 million raised. Higher tiers require an affiliated funding partner. Agencies and consultancies are not a fit.",
       "summary": "Rolling credit program for early-stage technology startups. Credits last one year or until used. Workers AI is not covered by credits from December 1, 2026.",
       "deadlineKind": "rolling",
@@ -337,7 +386,10 @@
       "awardLabel": "Free membership; partner cloud credits and discounts, no fixed cash award published",
       "awardMax": null,
       "valueTier": "varies",
-      "eligibility": ["bootstrapped", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "global"
+      ],
       "eligibilitySummary": "Incorporated AI startups less than 10 years old, with a working website, a clear NVIDIA use case, and at least one active founder. Funding stage does not matter. Consulting firms, crypto companies, cloud providers, resellers, and public companies do not qualify. No equity requirement.",
       "summary": "Free, rolling program for AI startups. Benefits include training, preferred hardware pricing, and access to free cloud credits from NVIDIA and partners. NVIDIA does not publish a single credit amount.",
       "deadlineKind": "rolling",
@@ -358,7 +410,10 @@
       "awardLabel": "Atlas credits and Voyage AI tokens; amount depends on stage",
       "awardMax": null,
       "valueTier": "varies",
-      "eligibility": ["bootstrapped", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "global"
+      ],
       "eligibilitySummary": "Startups 7 years old or younger, Series B or earlier, building a single software product, with an active company website and LinkedIn profile. Agencies and dev shops are not eligible. MongoDB describes a baseline tier for bootstrapped startups.",
       "summary": "Rolling database-credit program. The official FAQ says $500 credits are valid for six months and credits above $500 are valid for 12 months. The public page does not state a single maximum award.",
       "deadlineKind": "rolling",
@@ -380,7 +435,9 @@
       "awardLabel": "More than $1 million in cash, investments, and prizes",
       "awardMax": 1000000,
       "valueTier": "100k-plus",
-      "eligibility": ["global"],
+      "eligibility": [
+        "global"
+      ],
       "eligibilitySummary": "Student-driven startups from colleges or universities anywhere in the world, with at least two current student founders or managers. The startup must not have raised more than $500,000 in equity before July 1, 2026, or generated more than $300,000 in revenue in any 12-month period before that date. Teams must be seeking funding. This is not a general small-business grant.",
       "summary": "Student startup pitch competition in Houston, April 8–10, 2027. Prizes include cash, investments, and in-kind awards, so not every dollar is non-dilutive.",
       "deadlineKind": "fixed",
@@ -403,7 +460,11 @@
       "awardLabel": "$100,000, $60,000, and $30,000 grants for first, second, and third place in each region",
       "awardMax": 100000,
       "valueTier": "100k-plus",
-      "eligibility": ["bootstrapped", "women-minority-veteran", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "women-minority-veteran",
+        "global"
+      ],
       "eligibilitySummary": "Women-led, for-profit impact businesses. Last closed fiscal year revenue between $50,000 and $5 million, 5 to 250 team members, and no more than $2 million in dilutive funding. Businesses that have not raised external funding are encouraged to apply. The applicant must be a woman in a main leadership role.",
       "summary": "Annual grant and fellowship for women impact entrepreneurs. The 2027 application window has closed. The official page says the next call opens April 15 to June 15, 2027.",
       "deadlineKind": "none",
@@ -424,7 +485,10 @@
       "awardLabel": "$10,000 grants planned throughout 2027",
       "awardMax": 10000,
       "valueTier": "5k-25k",
-      "eligibility": ["us-small-business", "bootstrapped"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
       "eligibilitySummary": "Past rounds were for US-based for-profit small businesses, including Puerto Rico and the USVI, with the owner 18 or older. Confirm 2027 eligibility when the application opens. Nonprofits were not eligible in the prior published rules.",
       "summary": "Verizon's official funding page says $10,000 grants will be awarded throughout 2027, and that there is not currently an open Digital Ready grant. Application dates have not been announced. Hello Alice still displays an ongoing Verizon offer card, so confirm on Verizon's page before applying.",
       "deadlineKind": "none",
@@ -445,7 +509,9 @@
       "awardLabel": "Credit amount varies; new terms for the relaunch are not published",
       "awardMax": null,
       "valueTier": "varies",
-      "eligibility": ["global"],
+      "eligibility": [
+        "global"
+      ],
       "eligibilitySummary": "The current page says DigitalOcean prioritizes AI-native startups, excludes service businesses, and evaluates applicants that have raised $10 million or less, with a company website and domain email. Applications are paused, so these criteria may change at relaunch.",
       "summary": "Formerly Hatch. DigitalOcean says applications for the current cohort are paused while an updated program is prepared for early 2027. Existing members keep their current benefits.",
       "deadlineKind": "none",
@@ -466,7 +532,11 @@
       "awardLabel": "Varies by partner grant; Hello Alice says grant programs have no fees",
       "awardMax": null,
       "valueTier": "varies",
-      "eligibility": ["us-small-business", "bootstrapped", "women-minority-veteran"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped",
+        "women-minority-veteran"
+      ],
       "eligibilitySummary": "Hello Alice is a free platform that matches small business owners to partner grants, accelerators, and offers. Each grant has its own eligibility. Joining the platform is not itself an award.",
       "summary": "A rolling index of partner opportunities rather than a single grant. Hello Alice's opportunities page said 30 active opportunities were listed when checked. Individual deadlines change, so open each grant's own page.",
       "deadlineKind": "rolling",
@@ -487,7 +557,10 @@
       "awardLabel": "Typical amount listed as $10,000 x 2; amounts may vary by round",
       "awardMax": 10000,
       "valueTier": "5k-25k",
-      "eligibility": ["us-small-business", "bootstrapped"],
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
       "eligibilitySummary": "US-based entrepreneurs and small business owners aged 18 or older, with a Skip account, who complete the application before the round deadline.",
       "summary": "Merit-based small business grants. The official grant page listed the current status as Closed on December 20, 2026, and did not publish the next round's deadline.",
       "deadlineKind": "none",
@@ -508,7 +581,10 @@
       "awardLabel": "Equity-free accelerator; current pages checked do not state a cash prize",
       "awardMax": null,
       "valueTier": "varies",
-      "eligibility": ["bootstrapped", "global"],
+      "eligibility": [
+        "bootstrapped",
+        "global"
+      ],
       "eligibilitySummary": "MassChallenge says it takes no equity. Current programs are aimed at startups in specific challenge areas, often pre-seed to Series A, and some require in-person attendance in Boston. Confirm eligibility on the open program page when a cycle launches.",
       "summary": "Nonprofit accelerator. The 2026–2027 Challenge Cycle page says applications are closed and invites founders to join an interest list. No next deadline was published on the pages checked.",
       "deadlineKind": "none",
@@ -529,7 +605,9 @@
       "awardLabel": "No current award; program retired after 2024",
       "awardMax": null,
       "valueTier": "varies",
-      "eligibility": ["us-small-business"],
+      "eligibility": [
+        "us-small-business"
+      ],
       "eligibilitySummary": "The contest is not accepting applications. FedEx's current grants page describes the program in the past tense.",
       "summary": "Listed so founders searching for the FedEx grant can see that FedEx says the program ran from 2012 through 2024 and is retired. Do not use older contest pages that still show past application windows.",
       "deadlineKind": "none",
@@ -538,6 +616,124 @@
       "cycle": "FedEx says the Small Business Grants Program supported businesses for twelve years, starting in 2012 and continuing through 2024.",
       "lastVerified": "2026-12-20",
       "sourceNote": "Retired status checked on FedEx's official small business grants page.",
+      "listed": true
+    },
+    {
+      "slug": "nblk-2027-small-business-build-grant",
+      "name": "NBLK 2027 Small Business Build Grant",
+      "organizer": "NBLK LLC (New York)",
+      "officialUrl": "https://smallbusinessgrant.nblk.org/",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "5 grants of $1,500 each (covers one custom NBLK tool/software build plus a 1–2 hour consultation; $0 to apply, no purchase needed)",
+      "awardMax": 1500,
+      "valueTier": "under-5k",
+      "eligibility": [
+        "us-small-business"
+      ],
+      "eligibilitySummary": "US small businesses making less than $100,000/year and nonprofits, open at least 6 months and serving their community.",
+      "summary": "Non-dilutive build grant from NBLK LLC. Five winners receive a $1,500 custom tool or software build and a 1–2 hour consultation. Applying is free and no purchase is needed.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-04",
+      "deadlineTime": "23:59",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "January 4, 2027, 11:59 PM ET",
+      "cycle": "Applications close January 4, 2027 at 11:59 PM ET. Winners are notified January 15, 2027. Builds are completed by March 31, 2027.",
+      "lastVerified": "2026-12-20",
+      "sourceNote": "Award, eligibility, deadline, winner notice date, and build completion date checked on the official NBLK grant page.",
+      "listed": true
+    },
+    {
+      "slug": "ideafunding-2027",
+      "name": "IdeaFunding 2027",
+      "organizer": "Startup Tucson & University of Arizona Center for Innovation (UACI), presented by Arizona Commerce Authority (TENWEST)",
+      "officialUrl": "https://www.tenwest.com/ideafunding",
+      "type": "pitch",
+      "status": "open",
+      "awardLabel": "$50,000+ in non-dilutive cash and in-kind prizes across two tracks (Tech & Science; Main Street, Consumer & Community)",
+      "awardMax": 50000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "state-local"
+      ],
+      "eligibilitySummary": "Arizona-based early-stage companies and founders.",
+      "summary": "Arizona pitch competition with non-dilutive prizes. Applicants choose the Tech & Science track or the Main Street, Consumer & Community track.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-19",
+      "deadlineTime": "23:59",
+      "deadlineTimezone": "America/Phoenix",
+      "deadlineLabel": "January 19, 2027, 11:59 PM MST",
+      "cycle": "Applications close January 19, 2027 at 11:59 PM MST. The live showcase is April 2, 2027 in Tucson.",
+      "lastVerified": "2026-12-20",
+      "sourceNote": "Prize pool, tracks, Arizona eligibility, and official program page checked on TENWEST. Application close time and April 2, 2027 showcase checked on the TENWEST IdeaFunding announcement and application form.",
+      "listed": true
+    },
+    {
+      "slug": "colorado-2027-urban-agriculture-grant",
+      "name": "Colorado 2027 Urban Agriculture Grant Program",
+      "organizer": "Colorado Department of Agriculture (CDA)",
+      "officialUrl": "https://ag.colorado.gov/press-release/small-scale-and-urban-producers-eligible-for-up-to-30000-in-new-grant-funding",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Up to $30,000 per project ($630,000 total pool; requires 20% match via cash or in-kind labor)",
+      "awardMax": 30000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "state-local"
+      ],
+      "eligibilitySummary": "Independent urban and small-scale agricultural producers in Colorado serving local markets. Applicants must have or be willing to obtain a USDA FSA Farm, Tract, and Field Number. Government-owned and donation-only operations are ineligible.",
+      "summary": "Colorado Department of Agriculture grant for urban and small-scale producers. Projects may request up to $30,000 from a $630,000 pool and require a 20% cash or in-kind labor match.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-22",
+      "deadlineLabel": "January 22, 2027",
+      "cycle": "Applications are due January 22, 2027. The official notice does not publish a clock time.",
+      "lastVerified": "2026-12-20",
+      "sourceNote": "Award cap, total pool, match, eligibility, and January 22, 2027 deadline checked on the official Colorado Department of Agriculture notice.",
+      "listed": true
+    },
+    {
+      "slug": "pa-dep-small-business-advantage-grant-2026-2027",
+      "name": "PA DEP Small Business Advantage Grant (2026–2027)",
+      "organizer": "Pennsylvania Department of Environmental Protection (PA DEP)",
+      "officialUrl": "https://www.pa.gov/agencies/dep/programs-and-services/grants-loans-rebates/small-business-ombudsmans-office/small-business-advantage-grant",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Up to $7,500 to $12,000 per business (50%–80% reimbursement of eligible energy-efficiency, pollution-reduction, or waste-reduction project costs; higher cap in Environmental Justice Areas)",
+      "awardMax": 12000,
+      "valueTier": "5k-25k",
+      "eligibility": [
+        "us-small-business",
+        "state-local"
+      ],
+      "eligibilitySummary": "Pennsylvania-based small businesses with 100 or fewer full-time employees. Eligible work runs July 1, 2026 through June 30, 2027.",
+      "summary": "Pennsylvania reimbursement grant for energy-efficiency, pollution-reduction, or waste-reduction projects. Awards reimburse 50% to 80% of eligible costs, with a higher cap in Environmental Justice Areas.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-03-19",
+      "deadlineLabel": "March 19, 2027, or until funds are fully committed",
+      "cycle": "The application period closes March 19, 2027, or when funds are fully committed. Eligible project work must fall between July 1, 2026 and June 30, 2027.",
+      "lastVerified": "2026-12-20",
+      "sourceNote": "Reimbursement range, award caps, eligibility, project window, and March 19, 2027 close date checked on the official PA DEP program page.",
+      "listed": true
+    },
+    {
+      "slug": "elevenlabs-grants-program",
+      "name": "ElevenLabs Grants Program",
+      "organizer": "ElevenLabs",
+      "officialUrl": "https://elevenlabs.io/grants",
+      "type": "credits",
+      "status": "rolling",
+      "awardLabel": "33,000,000 characters over 12 months (680+ hours of Agents usage; $5,500+ stated value; Scale-level Voice AI platform access)",
+      "awardMax": 5500,
+      "valueTier": "5k-25k",
+      "eligibility": [],
+      "eligibilitySummary": "Early-stage startups with fewer than 25 employees building a long-term monetized product. A valid business email is required. Agencies, consulting firms, SMBs, and projects for minors under 18 are ineligible.",
+      "summary": "Rolling startup-credit program for Voice AI platform access. Accepted startups receive 33,000,000 characters over 12 months, described as 680+ hours of Agents usage and $5,500+ in stated value.",
+      "deadlineKind": "rolling",
+      "deadline": null,
+      "deadlineLabel": "Rolling; applications reviewed within about 1 week",
+      "cycle": "Applications are reviewed on a rolling basis. ElevenLabs says applicants hear back within about one week.",
+      "lastVerified": "2026-12-20",
+      "sourceNote": "Credit amount, stated value, eligibility, and rolling review checked on the official ElevenLabs Grants page.",
       "listed": true
     }
   ]
