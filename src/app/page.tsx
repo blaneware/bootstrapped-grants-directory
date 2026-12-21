@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Directory } from "@/components/Directory";
 import { FounderStack } from "@/components/FounderStack";
@@ -6,6 +7,10 @@ import { catalogUpdated, getPrograms } from "@/lib/programs";
 import { siteUrl } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   const programs = getPrograms();
