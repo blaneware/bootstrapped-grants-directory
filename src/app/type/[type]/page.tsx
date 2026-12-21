@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { ProgramList } from "@/components/ProgramList";
 import { TYPE_LABELS, TYPE_SLUGS } from "@/lib/labels";
 import { getPrograms } from "@/lib/programs";
+import { siteName } from "@/lib/site";
+import { socialTags } from "@/lib/social";
 
 export const dynamic = "force-dynamic";
 
@@ -12,10 +14,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { type } = await params;
   const key = TYPE_SLUGS[type];
   if (!key) return { title: "Program type" };
+  const title = `${TYPE_LABELS[key]} programs`;
+  const description = `Deadline-sorted ${TYPE_LABELS[key].toLowerCase()} listings for bootstrapped founders and small businesses.`;
   return {
-    title: `${TYPE_LABELS[key]} programs`,
-    description: `Deadline-sorted ${TYPE_LABELS[key].toLowerCase()} listings for bootstrapped founders and small businesses.`,
+    title,
+    description,
     alternates: { canonical: `/type/${type}` },
+    ...socialTags(`${title} · ${siteName}`, description, `/type/${type}`),
   };
 }
 

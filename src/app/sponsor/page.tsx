@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import { InquiryForm } from "@/components/InquiryForm";
+import { siteName } from "@/lib/site";
+import { socialTags } from "@/lib/social";
+
+const title = "Sponsor a featured slot";
+const description = "Ask about a clearly labeled featured slot on Open Ledger.";
 
 export const metadata: Metadata = {
-  title: "Sponsor a featured slot",
-  description: "Ask about a clearly labeled featured slot on Open Ledger.",
+  title,
+  description,
   alternates: { canonical: "/sponsor" },
+  ...socialTags(`${title} · ${siteName}`, description, "/sponsor"),
 };
 
 export default function SponsorPage() {

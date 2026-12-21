@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import { catalogUpdated } from "@/lib/programs";
+import { siteName } from "@/lib/site";
+import { socialTags } from "@/lib/social";
+
+const title = "How listings are verified";
+const description = "How Open Ledger checks grant deadlines, rolling programs, and retired contests.";
 
 export const metadata: Metadata = {
-  title: "How listings are verified",
-  description: "How Open Ledger checks grant deadlines, rolling programs, and retired contests.",
+  title,
+  description,
   alternates: { canonical: "/about" },
+  ...socialTags(`${title} · ${siteName}`, description, "/about"),
 };
 
 export default function AboutPage() {

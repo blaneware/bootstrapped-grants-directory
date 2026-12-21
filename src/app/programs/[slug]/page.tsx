@@ -5,7 +5,8 @@ import { FounderStack } from "@/components/FounderStack";
 import { countdownLabel } from "@/lib/deadlines";
 import { ELIGIBILITY_LABELS, STATUS_LABELS, TYPE_LABELS, TYPE_PATHS } from "@/lib/labels";
 import { getProgram } from "@/lib/programs";
-import { siteUrl } from "@/lib/site";
+import { siteName, siteUrl } from "@/lib/site";
+import { socialTags } from "@/lib/social";
 
 export const dynamic = "force-dynamic";
 
@@ -15,10 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const program = getProgram(slug);
   if (!program) return { title: "Program not found" };
+  const title = `${program.name} deadline, award, and eligibility`;
+  const description = `${program.awardLabel}. ${program.deadlineLabel}. ${program.eligibilitySummary}`;
   return {
-    title: `${program.name} deadline, award, and eligibility`,
-    description: `${program.awardLabel}. ${program.deadlineLabel}. ${program.eligibilitySummary}`,
+    title,
+    description,
     alternates: { canonical: `/programs/${program.slug}` },
+    ...socialTags(`${title} · ${siteName}`, description, `/programs/${program.slug}`),
   };
 }
 
