@@ -60,3 +60,10 @@ export type Partner = {
   url: string;
   cta: string;
 };
+
+export type PartnersFile = {
+  disclosure: string;
+  shopifyDisclosure: string;
+  footerDisclosure: string;
+  partners: Partner[];
+};
