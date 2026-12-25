@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "programs": [
     {
       "slug": "amber-grant",
@@ -734,6 +734,122 @@
       "cycle": "Applications are reviewed on a rolling basis. ElevenLabs says applicants hear back within about one week.",
       "lastVerified": "2026-12-20",
       "sourceNote": "Credit amount, stated value, eligibility, and rolling review checked on the official ElevenLabs Grants page.",
+      "listed": true
+    },
+    {
+      "slug": "delaware-rural-health-challenge",
+      "name": "Delaware Rural Health Challenge",
+      "organizer": "Delaware Prosperity Partnership (with FedTech)",
+      "officialUrl": "https://www.delawareruralhealth.com/",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "$5M Rural Tech Catalyst Fund (up to 12 startups across two tracks; milestone-based awards, 0% equity taken)",
+      "awardMax": null,
+      "valueTier": "varies",
+      "eligibility": [
+        "state-local"
+      ],
+      "eligibilitySummary": "Health tech startups whose products help Kent and Sussex County (rural Delaware) residents manage chronic conditions and get timely care. Solutions may also serve populations outside rural Delaware if they deliver measurable benefits for rural Delaware communities.",
+      "summary": "Non-dilutive challenge for health tech startups serving rural Delaware. Selected organizations receive milestone-based awards from a $5M fund, and the program takes 0% equity.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-15",
+      "deadlineTime": "17:00",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "Part 1 due January 15, 2027 at 5:00 PM ET",
+      "cycle": "Applications opened December 7, 2026 and are reviewed as they arrive. Part 1 is due January 15, 2027 at 5:00 PM ET. The next info session is Wednesday, January 13, 2027 at 12:00 PM ET.",
+      "lastVerified": "2026-12-24",
+      "sourceNote": "Fund size, tracks, equity terms, eligibility, Part 1 deadline, and info-session time checked on the official Delaware Rural Health Challenge page.",
+      "listed": true
+    },
+    {
+      "slug": "posthog-for-startups",
+      "name": "PostHog for Startups",
+      "organizer": "PostHog",
+      "officialUrl": "https://posthog.com/startups",
+      "type": "credits",
+      "status": "rolling",
+      "awardLabel": "$50,000 in PostHog credits for 12 months + $12,000 in partner perks (including $5,000 Depot credit, $1,500 off Incident.io, 50% off Speakeasy) + founder merch",
+      "awardMax": 50000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "bootstrapped"
+      ],
+      "eligibilitySummary": "Companies less than 2 years old that have raised less than $5M in funding (bootstrapped/unfunded startups eligible), signed up on or after Jan 1, 2023, applying with a company email domain (personal gmail/outlook addresses not accepted). One-time per founder/org; credits exclude PostHog AI tools (Desktop, Slack app, Replay Vision, PostHog AI, Inbox) and Boost BAA.",
+      "summary": "Rolling startup-credit program. Eligible companies receive $50,000 in PostHog credits for 12 months, $12,000 in partner perks, and founder merch.",
+      "deadlineKind": "rolling",
+      "deadline": null,
+      "deadlineLabel": "Rolling; no fixed deadline",
+      "cycle": "Applications are accepted on a rolling basis. PostHog does not publish a fixed close date.",
+      "lastVerified": "2026-12-24",
+      "sourceNote": "Credit amount, partner perks, eligibility, exclusions, and rolling admission checked on the official PostHog for Startups page.",
+      "listed": true
+    },
+    {
+      "slug": "mixpanel-for-startups",
+      "name": "Mixpanel for Startups",
+      "organizer": "Mixpanel",
+      "officialUrl": "https://mixpanel.com/startups/",
+      "type": "credits",
+      "status": "rolling",
+      "awardLabel": "1 year free on the Mixpanel Startup Plan (worth up to $145,000: 1 billion events, 1 million Session Replays, full analytics suite, Experiments, Data Pipelines, Group Analytics, Warehouse Connectors)",
+      "awardMax": 145000,
+      "valueTier": "100k-plus",
+      "eligibility": [],
+      "eligibilitySummary": "Early-stage startups meeting Mixpanel's company age and funding thresholds that have not previously been on a paid Mixpanel plan or redeemed another Mixpanel offer. Participants must start sending data within 90 days of acceptance; BAAs are not supported on the Startup Plan.",
+      "summary": "Rolling startup program offering one year free on the Mixpanel Startup Plan, stated as worth up to $145,000.",
+      "deadlineKind": "rolling",
+      "deadline": null,
+      "deadlineLabel": "Rolling; no fixed deadline",
+      "cycle": "Applications are accepted on a rolling basis. Mixpanel does not publish a fixed close date.",
+      "lastVerified": "2026-12-24",
+      "sourceNote": "Startup Plan value, included usage, and rolling offer checked on the official Mixpanel for Startups page. Eligibility uses only the verified company-age, funding, prior-plan, data-start, and BAA details supplied for this catalog check.",
+      "listed": true
+    },
+    {
+      "slug": "awesome-foundation-micro-grants",
+      "name": "The Awesome Foundation Micro-Grants",
+      "organizer": "The Awesome Foundation",
+      "officialUrl": "https://www.awesomefoundation.org/en/about_us",
+      "type": "grant",
+      "status": "rolling",
+      "awardLabel": "$1,000 no-strings-attached micro-grant (0% equity)",
+      "awardMax": 1000,
+      "valueTier": "under-5k",
+      "eligibility": [
+        "global"
+      ],
+      "eligibilitySummary": "Individuals and groups building novel or experimental projects across arts, technology, community development, and more. Apply to one of 40+ US city chapters or worldwide topic chapters (such as Conservation & Climate or Disability).",
+      "summary": "Rolling micro-grant program. Each autonomous chapter awards a $1,000 no-strings-attached grant, usually monthly, and takes 0% equity.",
+      "deadlineKind": "rolling",
+      "deadline": null,
+      "deadlineLabel": "Rolling / monthly chapter reviews; each autonomous chapter awards monthly",
+      "cycle": "Each fully autonomous chapter supports projects through micro-grants, usually given out monthly.",
+      "lastVerified": "2026-12-24",
+      "sourceNote": "Award amount, no-strings terms, chapter model, and monthly cadence checked on the official Awesome Foundation about page.",
+      "listed": true
+    },
+    {
+      "slug": "arch-grants-startup-competition",
+      "name": "Arch Grants Startup Competition",
+      "organizer": "Arch Grants",
+      "officialUrl": "https://archgrants.org/programs/startup-competition/",
+      "type": "grant",
+      "status": "upcoming",
+      "awardLabel": "$75,000 equity-free grant (+ $25,000 relocation grant for companies moving to St. Louis, plus eligibility for up to $100,000 in follow-on Growth Grants)",
+      "awardMax": 75000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "global",
+        "state-local"
+      ],
+      "eligibilitySummary": "Idea-stage to pre-Series A innovative, scalable, technology-enabled startups worldwide that commit to headquartering in the City of St. Louis, MO for at least one year.",
+      "summary": "Equity-free startup grant competition. The 2026 cycle is closed. The official page offers a 2027 Application Reminder.",
+      "deadlineKind": "none",
+      "deadline": null,
+      "deadlineLabel": "Upcoming; 2026 cycle closed; 2027 Application Reminder open on official page",
+      "cycle": "The 2026 application window closed March 31. The official page says applications for the 2026 Startup Competition are now closed and invites founders to request a 2027 application reminder.",
+      "lastVerified": "2026-12-24",
+      "sourceNote": "Award amounts, eligibility, closed 2026 status, and 2027 reminder checked on the official Arch Grants Startup Competition page.",
       "listed": true
     }
   ]
