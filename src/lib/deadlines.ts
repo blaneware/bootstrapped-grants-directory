@@ -137,9 +137,16 @@ export function resolveProgram(program: Program, now = new Date()): ResolvedProg
   const stillOpen = daysLeft !== null && daysLeft >= 0 && deadline !== null && deadline.getTime() >= now.getTime() - 60_000;
   const monthNow = zonedParts(now, DISPLAY_ZONE);
   const monthDeadline = deadline ? zonedParts(deadline, DISPLAY_ZONE) : null;
+  const fixedDeadlinePassed =
+    program.status === "open" &&
+    program.deadlineKind === "fixed" &&
+    deadline !== null &&
+    deadline.getTime() < now.getTime() - 60_000;
+  const status = fixedDeadlinePassed ? "closed" : program.status;
 
   return {
     ...program,
+    status,
     nextDeadline: deadline ? deadline.toISOString() : null,
     daysLeft: stillOpen ? daysLeft : null,
     deadlineDisplay:
