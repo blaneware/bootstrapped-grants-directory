@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "programs": [
     {
       "slug": "amber-grant",
@@ -21,9 +21,9 @@
       "deadlineKind": "monthly",
       "deadline": null,
       "deadlineLabel": "Last day of each month, 11:59 PM Eastern Time",
-      "cycle": "Each monthly grant runs from the 1st through 11:59 PM Eastern Time on the last day of the month. Winners are announced by the 21st of the following month. December's business-category grant is Fashion & Interior Design.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Deadline, award amounts, and eligibility checked on WomensNet's official rules page.",
+      "cycle": "Each monthly grant runs from the 1st through 11:59 PM Eastern Time on the last day of the month. Winners are announced by the 21st of the following month. The official rules list January's business-category grant as Skilled Trades and December's as Fashion & Interior Design. The monthly close is a published recurring rule, so the next cycle is the last day of the following month.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Monthly deadline rule, award amounts, eligibility, and the January business-category grant checked on WomensNet's official rules page on December 28, 2026.",
       "listed": true
     },
     {
@@ -44,10 +44,10 @@
       "summary": "Member grant for self-employed people and micro-businesses, reviewed four times a year. Applications can be submitted at any time and are grouped by the quarter in which they are completed.",
       "deadlineKind": "quarterly",
       "deadline": null,
-      "deadlineLabel": "Submit during October–December for the January review. NASE does not publish a clock time.",
+      "deadlineLabel": "Quarterly review. Applications completed January–March are reviewed in April, April–June in July, July–September in October, and October–December in January of the following year. NASE does not publish a clock time.",
       "cycle": "There is no single annual deadline. Applications completed January–March are reviewed in April, April–June in July, July–September in October, and October–December in January of the following year.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Quarterly review calendar, award amount, and membership rules checked on the official NASE Growth Grants page.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Quarterly review calendar, award amount, and membership rules checked on the official NASE Growth Grants page on December 28, 2026.",
       "listed": true
     },
     {
@@ -174,8 +174,8 @@
       "deadlineTime": "17:00",
       "deadlineLabel": "January 3, 2027, 5:00 PM; time zone not stated on the county page",
       "cycle": "Applications opened December 7, 2026 and close January 3, 2027 at 5:00 PM. Acceptance notices are due by January 20, 2027.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Amount, eligibility, and deadline checked on the official Daggett County grant page.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Amount, eligibility, and January 3, 2027, 5:00 PM deadline checked on the official Daggett County grant page on December 28, 2026. The county page still does not state a time zone.",
       "listed": true
     },
     {
@@ -243,14 +243,14 @@
         "bootstrapped"
       ],
       "eligibilitySummary": "For eligible US small business concerns doing health-related research and development. NIH states that it takes no ownership of the company. STTR requires a partnership with a nonprofit research institution. Institute budget limits can be higher than the standard guideline.",
-      "summary": "Non-dilutive federal R&D funding. Parent SBIR and STTR announcements accept applications three times a year. The next standard due date after December 20, 2026 is January 5, 2027.",
+      "summary": "Non-dilutive federal R&D funding. Parent SBIR and STTR announcements accept applications three times a year. The next standard due date after December 28, 2026 is January 5, 2027.",
       "deadlineKind": "fixed",
       "deadline": "2027-01-05",
       "deadlineTime": "17:00",
       "deadlineLabel": "January 5, 2027, 5:00 PM local time of the applicant organization",
       "cycle": "Standard parent-announcement due dates are September 5, January 5, and April 5. Due dates that fall on a weekend or federal holiday move to the next business day. Later standard dates include April 5, 2027.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Due dates checked on NIH SEED and the PA-27-100 / PA-27-102 announcements. Budget guidelines checked on the NIH SEED SBIR/STTR overview.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Standard due dates, including January 5, 2027, checked on the official NIH SEED funding opportunities page on December 28, 2026.",
       "listed": true
     },
     {
@@ -469,10 +469,10 @@
       "summary": "Annual grant and fellowship for women impact entrepreneurs. The 2027 application window has closed. The official page says the next call opens April 15 to June 15, 2027.",
       "deadlineKind": "none",
       "deadline": null,
-      "deadlineLabel": "Next call: April 15 to June 15, 2027. Not open on December 20, 2026.",
+      "deadlineLabel": "Next call: April 15 to June 15, 2027. Not open on December 28, 2026.",
       "cycle": "The 2027 edition closed June 16, 2026. The awards ceremony is May 27, 2027 in Amsterdam. The next application window is April 15 to June 15, 2027.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Award amounts, eligibility, and the next application window checked on the official Regional Awards page.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Award amounts, eligibility, and the next application window checked on the official Regional Awards page on December 28, 2026.",
       "listed": true
     },
     {
@@ -495,8 +495,8 @@
       "deadline": null,
       "deadlineLabel": "No open application; 2027 dates not announced",
       "cycle": "2026 applicants are to receive a final status no later than January 12, 2027. Verizon says the next grant application is not open and future dates have not been announced.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Current status checked on Verizon's official Digital Ready funding page.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Current status checked on Verizon's official Digital Ready funding page on December 28, 2026. The page still says there is not currently an open Digital Ready grant and future application dates have not been announced.",
       "listed": true
     },
     {
@@ -639,8 +639,8 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "January 4, 2027, 11:59 PM ET",
       "cycle": "Applications close January 4, 2027 at 11:59 PM ET. Winners are notified January 15, 2027. Builds are completed by March 31, 2027.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Award, eligibility, deadline, winner notice date, and build completion date checked on the official NBLK grant page.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Award, eligibility, and January 4, 2027, 11:59 PM New York time deadline checked on the official NBLK grant page on December 28, 2026.",
       "listed": true
     },
     {
@@ -848,8 +848,187 @@
       "deadline": null,
       "deadlineLabel": "Upcoming; 2026 cycle closed; 2027 Application Reminder open on official page",
       "cycle": "The 2026 application window closed March 31. The official page says applications for the 2026 Startup Competition are now closed and invites founders to request a 2027 application reminder.",
-      "lastVerified": "2026-12-24",
-      "sourceNote": "Award amounts, eligibility, closed 2026 status, and 2027 reminder checked on the official Arch Grants Startup Competition page.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Award amounts, eligibility, closed 2026 status, and 2027 reminder checked on the official Arch Grants Startup Competition page on December 28, 2026.",
+      "listed": true
+    },
+    {
+      "slug": "choose-iowa-value-added-grant",
+      "name": "Choose Iowa Value-Added Grant",
+      "organizer": "Choose Iowa, Iowa Department of Agriculture and Land Stewardship",
+      "officialUrl": "https://www.chooseiowa.com/grants/valueadded",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Up to $25,000 per awardee; reimbursement after the project is completed; 1:1 private match required",
+      "awardMax": 25000,
+      "valueTier": "5k-25k",
+      "eligibility": [
+        "us-small-business",
+        "state-local"
+      ],
+      "eligibilitySummary": "Individuals, businesses, agricultural cooperatives, nonprofits, or local governments that currently reside or conduct business in Iowa and are in good standing with the state. Applicants must provide a 1:1 financial match. In-kind contributions are not accepted. Preference is given to small and medium-sized businesses.",
+      "summary": "Cost-share grant to increase sales of Iowa agricultural products by expanding production capacity or market access. Funds are paid as reimbursement after the project is completed.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-15",
+      "deadlineTime": "12:00",
+      "deadlineTimezone": "America/Chicago",
+      "deadlineLabel": "January 15, 2027 at noon; the award timeline states noon CST",
+      "cycle": "The application opened December 1, 2026. The official deadline is January 15, 2027 at noon, and the award timeline states noon CST. Recipients are announced in late March 2027.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Award maximum, match, eligibility, opening date, and January 15, 2027 noon deadline checked on the official Choose Iowa Value-Added Grants page.",
+      "listed": true
+    },
+    {
+      "slug": "nasa-sbir-appendix-2027a-phase-i",
+      "name": "NASA SBIR Appendix 2027A Phase I",
+      "organizer": "NASA",
+      "officialUrl": "https://www.nasa.gov/sbir_sttr/",
+      "rulesUrl": "https://www.nasa.gov/sbir_sttr/phase-i/",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Up to $225,000; SBIR Phase I period of performance 6 months",
+      "awardMax": 225000,
+      "valueTier": "100k-plus",
+      "eligibility": [
+        "us-small-business"
+      ],
+      "eligibilitySummary": "NASA's SBIR/STTR program is for entrepreneurs, startups, and small businesses with fewer than 500 employees. Phase I is available to small businesses.",
+      "summary": "Non-dilutive NASA SBIR Phase I solicitation. Appendix 2027A opened December 7, 2026. Selection announcements are scheduled for April 2027.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-20",
+      "deadlineTime": "17:00",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "January 20, 2027, by 5:00 PM ET",
+      "cycle": "The NASA program schedule lists Appendix 2027A SBIR Phase I as open 12/7/26 and closing 1/20/27, with selection announcement in April 2027. The Appendix 27A solicitation says proposals are due January 20, 2027, by 5:00 PM ET.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Schedule dates checked on the official NASA SBIR/STTR page. Award amount checked on the official NASA Phase I page. The 5:00 PM ET due time checked in the official Appendix 27A solicitation.",
+      "listed": true
+    },
+    {
+      "slug": "mlsc-access-and-accelerate-grant",
+      "name": "Massachusetts Life Sciences Center Access and Accelerate Grant",
+      "organizer": "Massachusetts Life Sciences Center",
+      "officialUrl": "https://www.masslifesciences.com/programs/access-and-accelerate-grant/",
+      "type": "grant",
+      "status": "upcoming",
+      "awardLabel": "Typically $75,000 to $100,000; awards may not exceed $150,000",
+      "awardMax": 150000,
+      "valueTier": "100k-plus",
+      "eligibility": [
+        "state-local"
+      ],
+      "eligibilitySummary": "Applicants must be headquartered or have significant operations in Massachusetts, be developing an innovative life science technology, and demonstrate a defined commercialization milestone. The Q1 2027 cycle is for the Therapeutics sector, with a focus on In Vivo Efficacy Studies.",
+      "summary": "Commercialization grant for early-stage Massachusetts life science companies. The Q1 2027 Therapeutics cycle is not open yet on December 28, 2026.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-29",
+      "deadlineTime": "13:00",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "Applications accepted from January 4 to January 29, 2027 at 1 p.m. ET",
+      "cycle": "The official page says Therapeutics applications will be accepted from January 4 to January 29, 2027 at 1 p.m. ET. Award notification is listed for April 2027.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Application window, award range, and eligibility checked on the official MLSC Access and Accelerate Grant page.",
+      "listed": true
+    },
+    {
+      "slug": "citizensnyc-neighborhood-business-grants",
+      "name": "CitizensNYC Neighborhood Business Grants",
+      "organizer": "CitizensNYC",
+      "officialUrl": "https://www.citizensnyc.org/nbg/",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Up to $5,000",
+      "awardMax": 5000,
+      "valueTier": "5k-25k",
+      "eligibility": [
+        "us-small-business",
+        "state-local"
+      ],
+      "eligibilitySummary": "New York small business owners. The business must be in one of New York City's five boroughs, operating for at least two years, with 10 or fewer employees, profit-generating, and able to provide proof of business.",
+      "summary": "Microgrant for community-minded small businesses in New York City. Applications are currently open.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-02-01",
+      "deadlineTime": "17:00",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "February 1, 2027, at 5:00 PM; also stated as Monday, February 1st at 5 pm ET",
+      "cycle": "Applications opened November 2, 2026. The official deadline is February 1, 2027, at 5:00 PM. Grant decisions are announced in May 2027.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Award amount, eligibility, open status, and February 1, 2027 deadline checked on the official CitizensNYC Neighborhood Business Grants page.",
+      "listed": true
+    },
+    {
+      "slug": "microsoft-imagine-cup-2027",
+      "name": "Microsoft Imagine Cup 2027",
+      "organizer": "Microsoft",
+      "officialUrl": "https://imaginecup.microsoft.com/support/faq",
+      "rulesUrl": "https://www.microsoft.com/en-us/startups/blog/imagine-cup-2027-why-this-is-an-opportunity-for-early-stage-founders/",
+      "type": "pitch",
+      "status": "open",
+      "awardLabel": "World Championship: first place $250,000 cash and $1 million in Startup credits; second $50,000 cash and $350,000 credits; third $25,000 cash and $350,000 credits. Student prize: $25,000 cash and $250,000 credits",
+      "awardMax": 250000,
+      "valueTier": "100k-plus",
+      "eligibility": [
+        "global"
+      ],
+      "eligibilitySummary": "Eligible early-stage startups developing software-based products or services. The startup must be a registered legal entity founded on or after November 2, 2024, and must not have raised Series C or later. Entrants must be at least 18. Previous Imagine Cup winners are not eligible. Sanctioned countries and regions are excluded. Judging requires a valid Azure subscription and, by February 28, at least $1 on 10 unique eligible Azure services. A Microsoft for Startups account is also required for the application.",
+      "summary": "Startup pitch competition presented by Microsoft for Startups. Applications are open through February 28, 2027.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-02-28",
+      "deadlineTime": "23:59",
+      "deadlineTimezone": "America/Chicago",
+      "deadlineLabel": "February 28, 2027, 11:59 p.m. CST",
+      "cycle": "The official FAQ says applications close at 11:59 p.m. CST on February 28, 2027. Microsoft's startup blog says applications are open through February 28, 2027.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Deadline, eligibility, Azure requirements, and prizes checked on the official Imagine Cup FAQ and Microsoft for Startups blog.",
+      "listed": true
+    },
+    {
+      "slug": "fairfax-founders-fund",
+      "name": "Fairfax Founders Fund",
+      "organizer": "Fairfax County Department of Economic Initiatives",
+      "officialUrl": "https://www.fairfaxcounty.gov/economic-initiatives/fairfax-founders-fund",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Up to $50,000 per awardee; 50% match required",
+      "awardMax": 50000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "bootstrapped",
+        "state-local"
+      ],
+      "eligibilitySummary": "For-profit companies registered and in good standing with the Virginia SCC, with a principal place of business and BPOL in Fairfax County or the Towns of Herndon, Vienna, or Clifton. Applicants must be or intend to become an innovative product-focused technology enterprise, have raised no more than $1,000,000 of startup funding, have no more than $250,000 gross revenue in the prior 12 months, and provide a 50% match.",
+      "summary": "Non-dilutive grant and technical assistance for early-stage startups in Fairfax County. Cohort 4 applications are open through January 15, 2027.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-15",
+      "deadlineLabel": "January 15, 2027; the official page says applications are accepted November 16, 2026 through January 15, 2027 and does not state a clock time",
+      "cycle": "Cohort 4 applications are accepted November 16, 2026 through January 15, 2027.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Award amount, eligibility, match, and January 15, 2027 close date checked on the official Fairfax County Founders Fund page.",
+      "listed": true
+    },
+    {
+      "slug": "nia-2027-startup-challenge",
+      "name": "2027 NIA Start-Up Challenge and Accelerator",
+      "organizer": "National Institute on Aging",
+      "officialUrl": "https://www.nih.gov/challenges/2027-nia-start-challenge-accelerator",
+      "type": "pitch",
+      "status": "open",
+      "awardLabel": "Up to $994,000 in cash prizes: up to 21 Stage 1 finalists receive $24,000 each, and up to 7 Stage 2 winners receive $70,000 each, plus an accelerator",
+      "awardMax": 70000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "us-small-business",
+        "bootstrapped"
+      ],
+      "eligibilitySummary": "Early-stage entrepreneurs with innovative ideas for technologies to improve healthy aging. A private entity must be incorporated in and maintain a primary place of business in the United States. Individuals must be US citizens or permanent residents to win a monetary prize. Participants must have formed, or intend to form by November 1, 2027, a US-owned small business eligible for NIH SBIR/STTR funding.",
+      "summary": "NIH challenge for aging-related technologies. Submissions are open through January 15, 2027, with later accelerator and pitch stages for finalists.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-15",
+      "deadlineTime": "23:59",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "January 15, 2027, 11:59 PM ET",
+      "cycle": "Submissions are accepted from December 1, 2026 to January 15, 2027. The official page says to submit by 11:59 PM ET on January 15, 2027. Stage 1 finalists are announced in May 2027.",
+      "lastVerified": "2026-12-28",
+      "sourceNote": "Prize amounts, eligibility, submission window, and 11:59 PM ET deadline checked on the official NIH challenge page.",
       "listed": true
     }
   ]
