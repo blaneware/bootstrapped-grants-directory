@@ -10,6 +10,7 @@ export function SiteHeader() {
         </Link>
         <nav className="nav" aria-label="Primary">
           <Link href="/deadlines/closing-this-week">Closing soon</Link>
+          <Link href="/deadlines/january-march-2027">Jan–Mar 2027</Link>
           <Link href="/type/startup-credits">Credits</Link>
           <Link href="/submit">Submit a program</Link>
           <Link href="/sponsor">Sponsor</Link>

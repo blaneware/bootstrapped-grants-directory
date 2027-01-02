@@ -36,6 +36,6 @@ Rules for edits:
 - `/programs/[slug]` program detail
 - `/type/[type]` program-type landing pages
 - `/eligibility/[tag]` eligibility landing pages
-- `/deadlines/closing-this-week`, `/deadlines/closing-this-month`, `/deadlines/rolling`
+- `/deadlines/closing-this-week`, `/deadlines/closing-this-month`, `/deadlines/rolling`, `/deadlines/january-march-2027`
 - `/submit` and `/sponsor` forms, stored through `/api/inquiries`
 - `/og-image.png` social preview used by Open Graph and X card tags

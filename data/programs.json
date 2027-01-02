@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-02",
   "programs": [
     {
       "slug": "amber-grant",
@@ -16,14 +16,14 @@
         "bootstrapped",
         "women-minority-veteran"
       ],
-      "eligibilitySummary": "Women 18 or older whose business is at least 50% women-owned and based in the United States or Canada. Idea-stage, pre-revenue, and revenue-generating businesses can apply. A $15 application fee applies, with a fee waiver available on request.",
+      "eligibilitySummary": "Women 18 or older whose primary residence is in the United States or Canada and whose business is based, or will be based, in either country. Businesses must be at least 50% women-owned. Eligible businesses include established businesses, pre-revenue ventures, and idea-stage startups. Qualifying revenue-generating nonprofits may apply. The standard application fee is $15, with a fee waiver available before applying.",
       "summary": "Monthly non-dilutive grants for women-owned businesses. One application is considered for the monthly Amber Grant, the Startup Grant, and that month's business-category grant.",
       "deadlineKind": "monthly",
       "deadline": null,
-      "deadlineLabel": "Last day of each month, 11:59 PM Eastern Time",
-      "cycle": "Each monthly grant runs from the 1st through 11:59 PM Eastern Time on the last day of the month. Winners are announced by the 21st of the following month. The official rules list January's business-category grant as Skilled Trades and December's as Fashion & Interior Design. The monthly close is a published recurring rule, so the next cycle is the last day of the following month.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Monthly deadline rule, award amounts, eligibility, and the January business-category grant checked on WomensNet's official rules page on December 28, 2026.",
+      "deadlineLabel": "Last day of each month, 11:59:59 PM Eastern Time",
+      "cycle": "Each monthly application period begins on the first day of the calendar month and closes at 11:59:59 PM Eastern Time on the last day of that month. January's business-category grant is Skilled Trades. The monthly close is a published recurring rule, so the next cycle is the last day of the following month.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Monthly close time, eligibility, award amounts, and the January business category checked on WomensNet's official rules page on January 2, 2027.",
       "listed": true
     },
     {
@@ -46,8 +46,8 @@
       "deadline": null,
       "deadlineLabel": "Quarterly review. Applications completed January–March are reviewed in April, April–June in July, July–September in October, and October–December in January of the following year. NASE does not publish a clock time.",
       "cycle": "There is no single annual deadline. Applications completed January–March are reviewed in April, April–June in July, July–September in October, and October–December in January of the following year.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Quarterly review calendar, award amount, and membership rules checked on the official NASE Growth Grants page on December 28, 2026.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Quarterly review calendar, award amount, and membership rules checked on the official NASE Growth Grants page on January 2, 2027. January–March applications are reviewed in April.",
       "listed": true
     },
     {
@@ -71,8 +71,8 @@
       "deadline": null,
       "deadlineLabel": "Monthly selection; confirm the current cutoff on the application page",
       "cycle": "The official site says one Fellow is selected each month and that feedback is usually sent by the end of the following month. The fetched program page did not state a clock time for the monthly cutoff.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Award amounts, monthly cadence, US residency, and the $19 fee checked on freedfellowship.com.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Monthly $500 grant, $2,500 year-end grant, $19 fee, and monthly selection checked on freedfellowship.com on January 2, 2027. The page still does not publish a clock time for the monthly cutoff.",
       "listed": true
     },
     {
@@ -95,8 +95,8 @@
       "deadline": "2027-01-31",
       "deadlineLabel": "January 31, 2027; time of day and time zone not stated",
       "cycle": "The official grant page says the deadline is January 31, 2027, and winners are announced the following week.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Amount and January 31, 2027 deadline checked on the official Galaxy Grants page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Current $3,500 grant and January 31, 2027 deadline checked on the official Galaxy Grants page on January 2, 2027.",
       "listed": true
     },
     {
@@ -122,8 +122,8 @@
       "deadlineTimezone": "America/Los_Angeles",
       "deadlineLabel": "January 8, 2027, 11:59 PM PST",
       "cycle": "Applications opened December 7, 2026. The grant page says applications close January 8, 2027, and awardees are selected in February 2027. The application page states the cutoff as 11:59 PM PST.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Award, eligibility, and deadline checked on the official Winter 2026 grant and application pages.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Three $10,000 grants, eligibility, and January 8, 2027 close date checked on the official Makers Mindset Winter 2026 grant page on January 2, 2027.",
       "listed": true
     },
     {
@@ -148,8 +148,8 @@
       "deadlineTime": "23:59",
       "deadlineLabel": "January 10, 2027, 11:59 PM; time zone not stated on the county page",
       "cycle": "Applications are accepted from December 8, 2026 through January 10, 2027, 11:59 PM. Awards are expected in early March 2027.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Amount, eligibility, and application window checked on the official Ulster County program page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Amount, eligibility, and January 10, 2027, 11:59 PM deadline checked on the official Ulster County program page on January 2, 2027.",
       "listed": true
     },
     {
@@ -174,8 +174,8 @@
       "deadlineTime": "17:00",
       "deadlineLabel": "January 3, 2027, 5:00 PM; time zone not stated on the county page",
       "cycle": "Applications opened December 7, 2026 and close January 3, 2027 at 5:00 PM. Acceptance notices are due by January 20, 2027.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Amount, eligibility, and January 3, 2027, 5:00 PM deadline checked on the official Daggett County grant page on December 28, 2026. The county page still does not state a time zone.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Amount, eligibility, and January 3, 2027, 5:00 PM deadline checked on the official Daggett County grant page on January 2, 2027. The county page still does not state a time zone.",
       "listed": true
     },
     {
@@ -197,10 +197,10 @@
       "summary": "Annual business-plan grant for new silver jewelry designers. Applicants answer 15 business questions and submit a design portfolio. The official page says the deadline is May 1st and names the 2027 Halstead Grant.",
       "deadlineKind": "fixed",
       "deadline": "2027-05-01",
-      "deadlineLabel": "May 1, 2027; confirm submission mechanics on the official application packet",
+      "deadlineLabel": "May 1; the official 2027 page says the deadline is May 1st and does not state the year in that sentence",
       "cycle": "The grant is awarded each summer. The official site states the deadline is May 1st and presents the 2027 cycle.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Prize, May 1 deadline, and eligibility rules checked on the official Halstead Grant site and FAQ.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "2027 prize details and the May 1 deadline checked on the official Halstead Grant page on January 2, 2027.",
       "listed": true
     },
     {
@@ -209,7 +209,7 @@
       "organizer": "DoorDash, administered with Hello Alice",
       "officialUrl": "https://www.helloalice.com/opportunities/grants/doordash-local-business-disaster-relief-fund-el-nino-2026",
       "type": "grant",
-      "status": "confirm",
+      "status": "closed",
       "awardLabel": "$2,000",
       "awardMax": 2000,
       "valueTier": "under-5k",
@@ -219,13 +219,13 @@
         "state-local"
       ],
       "eligibilitySummary": "For-profit, independently owned small businesses with a brick-and-mortar location in the city of Los Angeles, open at least six months, no more than three locations, fewer than 50 employees per location, and 2025 revenue of $3 million or less per location. DoorDash says it prioritizes businesses on its platform. Nonprofits are not eligible.",
-      "summary": "Preparedness grants for Los Angeles small businesses facing forecast winter storms. Hello Alice's opportunities index still listed the grant as accepting applications on December 20, 2026, but the grant page itself shows two different close dates.",
+      "summary": "Preparedness grants for Los Angeles small businesses. The official Hello Alice page listed applications as closed on January 2, 2027. No 2027 cycle date was published.",
       "deadlineKind": "none",
       "deadline": null,
-      "deadlineLabel": "Official page conflicts: December 21, 2026, 6 PM PT in the timeline, and December 14, 2026, 6 PM PT in the FAQ",
+      "deadlineLabel": "Applications closed. Next cycle TBA. The official page still conflicts on whether the 2026 close was December 21 or December 14.",
       "cycle": "The grant page header says apply by December 21, 2026, and the timeline says applications close Monday, December 21 at 6 PM PT. The FAQ on the same page says applications close Monday, December 14, 2026 at 6 PM PT. Confirm the live status on the official page before applying.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Amount, eligibility, and the conflicting close dates were read on the Hello Alice grant page. The opportunities index still marked the grant as accepting applications.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Closed status checked on the official Hello Alice grant page on January 2, 2027. The same page still shows conflicting December 2026 close dates.",
       "listed": true
     },
     {
@@ -243,14 +243,14 @@
         "bootstrapped"
       ],
       "eligibilitySummary": "For eligible US small business concerns doing health-related research and development. NIH states that it takes no ownership of the company. STTR requires a partnership with a nonprofit research institution. Institute budget limits can be higher than the standard guideline.",
-      "summary": "Non-dilutive federal R&D funding. Parent SBIR and STTR announcements accept applications three times a year. The next standard due date after December 28, 2026 is January 5, 2027.",
+      "summary": "Non-dilutive federal R&D funding. Parent SBIR and STTR announcements accept applications three times a year. The next standard due date after January 2, 2027 is January 5, 2027.",
       "deadlineKind": "fixed",
       "deadline": "2027-01-05",
       "deadlineTime": "17:00",
       "deadlineLabel": "January 5, 2027, 5:00 PM local time of the applicant organization",
       "cycle": "Standard parent-announcement due dates are September 5, January 5, and April 5. Due dates that fall on a weekend or federal holiday move to the next business day. Later standard dates include April 5, 2027.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Standard due dates, including January 5, 2027, checked on the official NIH SEED funding opportunities page on December 28, 2026.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Standard due dates, including January 5, 2027, checked on the official NIH SEED funding opportunities page on January 2, 2027.",
       "listed": true
     },
     {
@@ -275,8 +275,8 @@
       "deadlineTime": "17:00",
       "deadlineLabel": "March 4, 2027, 5:00 PM submitter's local time",
       "cycle": "NSF 26-510 lists full-proposal deadlines of March 4, 2027 and July 7, 2027, then the first Thursday in March and the first Wednesday in July annually. A Project Pitch must be invited before the full proposal.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Deadlines and the no-equity statement checked on the NSF solicitation and the NSF SBIR full-proposal page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "March 4, 2027 full-proposal deadline and 5:00 PM submitter's local time checked on the official NSF SBIR full-proposal page on January 2, 2027.",
       "listed": true
     },
     {
@@ -299,8 +299,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling; no application deadline published",
       "cycle": "Applications are accepted on a rolling basis. AWS says applicants hear back within 5 to 10 business days.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Tiers, credit amounts, and eligibility checked on the official AWS Activate Credits page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Credit tiers, eligibility, and 5 to 10 business day review checked on the official AWS Activate Credits page on January 2, 2027.",
       "listed": true
     },
     {
@@ -311,7 +311,7 @@
       "rulesUrl": "https://cloud.google.com/startup/faq",
       "type": "credits",
       "status": "rolling",
-      "awardLabel": "Start tier: up to $2,000. Scale and Scale AI: $200,000 to $350,000",
+      "awardLabel": "Start tier: $2,000. Scale and Scale AI: $200,000 to $350,000. The program page also says up to $350,000 in Cloud credits.",
       "awardMax": 350000,
       "valueTier": "100k-plus",
       "eligibility": [
@@ -323,8 +323,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling; no application deadline published",
       "cycle": "Applications are reviewed on a rolling basis. Google says most decisions arrive within 5 to 7 days.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Tiers, credit ranges, and eligibility checked on the official Google Cloud startup FAQ and program pages.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Credit tiers and rolling review checked on the official Google for Startups Cloud Program page on January 2, 2027.",
       "listed": true
     },
     {
@@ -335,21 +335,21 @@
       "rulesUrl": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/overview",
       "type": "credits",
       "status": "rolling",
-      "awardLabel": "Up to $150,000 in Startup credits over time; Investor Network startups may unlock more",
+      "awardLabel": "Up to $150,000 in Startup credits over time",
       "awardMax": 150000,
       "valueTier": "100k-plus",
       "eligibility": [
         "bootstrapped",
         "global"
       ],
-      "eligibilitySummary": "Privately held, for-profit software companies that own their product, headquartered where Azure is available, and not yet at Series C. Startups can apply without an investor referral code. Investor Network codes can unlock higher benefits. Agencies, consultancies, and crypto mining are excluded.",
+      "eligibilitySummary": "Microsoft for Startups is designed for early-stage startups building software products, including AI-powered and cloud-based applications. The official page says startups can unlock up to $5,000 through business verification and up to $150,000 over time.",
       "summary": "Rolling Azure credit program, formerly associated with Founders Hub. Credits increase as the startup meets verification and usage milestones.",
       "deadlineKind": "rolling",
       "deadline": null,
       "deadlineLabel": "Rolling; no application deadline published",
       "cycle": "Apply at startups.microsoft.com. Microsoft says applications are typically reviewed within three business days. Credits must be activated within 90 days of accepting the program agreement.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Credit ceiling, application path, and eligibility checked on Microsoft's official startup pages and Learn documentation.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Credit maximum and program description checked on the official Microsoft for Startups page on January 2, 2027.",
       "listed": true
     },
     {
@@ -372,8 +372,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling; no application deadline published",
       "cycle": "Applications are reviewed in the order received. Cloudflare says to wait for the decision email and not to submit duplicates.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Tiers, bootstrapped eligibility, and credit rules checked on the official Cloudflare for Startups page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Credit tiers, eligibility, one-year credit term, and Workers AI exclusion checked on the official Cloudflare for Startups page on January 2, 2027.",
       "listed": true
     },
     {
@@ -396,8 +396,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling; NVIDIA says there are no application fees, deadlines, or cohorts",
       "cycle": "Apply at any time. Members must keep company and product details current to remain eligible for benefits.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Eligibility, free membership, and rolling admission checked on the official NVIDIA Inception page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Free membership, eligibility, and the statement that there are no application fees, deadlines, or cohorts checked on the official NVIDIA Inception page on January 2, 2027.",
       "listed": true
     },
     {
@@ -420,8 +420,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling; no application deadline published",
       "cycle": "MongoDB says it reviews applications and emails a decision, and asks applicants to write if they have not heard back within five business days.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Eligibility, bootstrapped tier, and credit-validity rules checked on the official MongoDB for Startups page. A maximum credit amount was not stated in the fetched FAQ.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Eligibility, tiered credits, and credit validity checked on the official MongoDB for Startups page on January 2, 2027.",
       "listed": true
     },
     {
@@ -446,8 +446,8 @@
       "deadlineTimezone": "America/Chicago",
       "deadlineLabel": "January 29, 2027, 11:59 PM CST",
       "cycle": "Applications opened November 9, 2026 and close January 29, 2027 at 11:59 PM CST. Invited teams are announced February 16, 2027.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Deadline, prize description, and eligibility checked on the official Rice Business Plan Competition pages.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "April 8-10, 2027 competition dates and January 29, 2027 application deadline checked on the official Rice Business Plan Competition page on January 2, 2027.",
       "listed": true
     },
     {
@@ -469,10 +469,10 @@
       "summary": "Annual grant and fellowship for women impact entrepreneurs. The 2027 application window has closed. The official page says the next call opens April 15 to June 15, 2027.",
       "deadlineKind": "none",
       "deadline": null,
-      "deadlineLabel": "Next call: April 15 to June 15, 2027. Not open on December 28, 2026.",
+      "deadlineLabel": "Next call: April 15 to June 15, 2027. Not open on January 2, 2027.",
       "cycle": "The 2027 edition closed June 16, 2026. The awards ceremony is May 27, 2027 in Amsterdam. The next application window is April 15 to June 15, 2027.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Award amounts, eligibility, and the next application window checked on the official Regional Awards page on December 28, 2026.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Award amounts and the next application window checked on the official Regional Awards page on January 2, 2027.",
       "listed": true
     },
     {
@@ -490,13 +490,13 @@
         "bootstrapped"
       ],
       "eligibilitySummary": "Past rounds were for US-based for-profit small businesses, including Puerto Rico and the USVI, with the owner 18 or older. Confirm 2027 eligibility when the application opens. Nonprofits were not eligible in the prior published rules.",
-      "summary": "Verizon's official funding page says $10,000 grants will be awarded throughout 2027, and that there is not currently an open Digital Ready grant. Application dates have not been announced. Hello Alice still displays an ongoing Verizon offer card, so confirm on Verizon's page before applying.",
+      "summary": "Verizon's official funding page says $10,000 grants will be awarded throughout 2027. There is not currently an open Digital Ready grant, and future application dates have not been announced.",
       "deadlineKind": "none",
       "deadline": null,
-      "deadlineLabel": "No open application; 2027 dates not announced",
+      "deadlineLabel": "Next cycle TBA. Verizon says $10,000 grants will be awarded throughout 2027, and that no future application dates have been announced.",
       "cycle": "2026 applicants are to receive a final status no later than January 12, 2027. Verizon says the next grant application is not open and future dates have not been announced.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Current status checked on Verizon's official Digital Ready funding page on December 28, 2026. The page still says there is not currently an open Digital Ready grant and future application dates have not been announced.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Current status checked on Verizon's official Digital Ready funding page on January 2, 2027.",
       "listed": true
     },
     {
@@ -518,8 +518,8 @@
       "deadline": null,
       "deadlineLabel": "Applications paused; relaunch scheduled for early 2027",
       "cycle": "The official FAQ says the new program is scheduled to launch in early 2027 and does not give a day.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Pause, relaunch timing, and current eligibility notes checked on the official DigitalOcean Startups page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Application pause and early 2027 relaunch checked on the official DigitalOcean Startups page on January 2, 2027.",
       "listed": true
     },
     {
@@ -538,38 +538,40 @@
         "women-minority-veteran"
       ],
       "eligibilitySummary": "Hello Alice is a free platform that matches small business owners to partner grants, accelerators, and offers. Each grant has its own eligibility. Joining the platform is not itself an award.",
-      "summary": "A rolling index of partner opportunities rather than a single grant. Hello Alice's opportunities page said 30 active opportunities were listed when checked. Individual deadlines change, so open each grant's own page.",
+      "summary": "A rolling index of partner opportunities rather than a single grant. Hello Alice's opportunities page said 27 active opportunities were listed when checked on January 2, 2027.",
       "deadlineKind": "rolling",
       "deadline": null,
       "deadlineLabel": "Rolling index; each partner grant has its own deadline",
       "cycle": "New partner grants appear through the year. Check the individual opportunity page for the current deadline.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Platform description and the active-opportunities count checked on the official Hello Alice opportunities page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Platform description and the active-opportunities count checked on the official Hello Alice opportunities page on January 2, 2027.",
       "listed": true
     },
     {
       "slug": "skip-10k-grants",
       "name": "Skip $10,000 Grants",
       "organizer": "Skip / YoGovernment",
-      "officialUrl": "https://helloskip.com/grants/skip-10k-grants",
+      "officialUrl": "https://helloskip.com/funding-details/10k-kickoff-grant-27",
       "type": "grant",
-      "status": "closed",
-      "awardLabel": "Typical amount listed as $10,000 x 2; amounts may vary by round",
+      "status": "open",
+      "awardLabel": "1 × $10,000 grant in the 2027 Kickoff round",
       "awardMax": 10000,
       "valueTier": "5k-25k",
       "eligibility": [
         "us-small-business",
         "bootstrapped"
       ],
-      "eligibilitySummary": "US-based entrepreneurs and small business owners aged 18 or older, with a Skip account, who complete the application before the round deadline.",
-      "summary": "Merit-based small business grants. The official grant page listed the current status as Closed on December 20, 2026, and did not publish the next round's deadline.",
-      "deadlineKind": "none",
-      "deadline": null,
-      "deadlineLabel": "Closed as of December 20, 2026; next deadline not published on the status page",
-      "cycle": "Skip describes the grants as periodic rounds. Watch the official page for the next opening.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Closed status and eligibility checked on the official Skip $10,000 grants page.",
-      "listed": true
+      "eligibilitySummary": "All U.S.-based entrepreneurs and small business owners, age 18 or older. Applicants must complete all required questions and submit before the deadline.",
+      "summary": "Skip's 2027 Kickoff Grant is open with one $10,000 award. The official round page says to apply by January 31 at 11:59 PM ET.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-31",
+      "deadlineLabel": "January 31, 2027, 11:59 PM ET. The same official page also lists the due date as February 1, 2027 at 4am.",
+      "cycle": "The official 2027 Kickoff Grant page says the round is open and the deadline is January 31 at 11:59 PM ET.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Open status, $10,000 award, eligibility, and January 31, 11:59 PM ET deadline checked on Skip's official 2027 Kickoff Grant page on January 2, 2027.",
+      "listed": true,
+      "deadlineTime": "23:59",
+      "deadlineTimezone": "America/New_York"
     },
     {
       "slug": "masschallenge",
@@ -577,7 +579,7 @@
       "organizer": "MassChallenge",
       "officialUrl": "https://masschallenge.org/founders/",
       "type": "accelerator",
-      "status": "closed",
+      "status": "upcoming",
       "awardLabel": "Equity-free accelerator; current pages checked do not state a cash prize",
       "awardMax": null,
       "valueTier": "varies",
@@ -586,13 +588,13 @@
         "global"
       ],
       "eligibilitySummary": "MassChallenge says it takes no equity. Current programs are aimed at startups in specific challenge areas, often pre-seed to Series A, and some require in-person attendance in Boston. Confirm eligibility on the open program page when a cycle launches.",
-      "summary": "Nonprofit accelerator. The 2026–2027 Challenge Cycle page says applications are closed and invites founders to join an interest list. No next deadline was published on the pages checked.",
+      "summary": "Nonprofit accelerator that says it takes no equity. On January 2, 2027 the official founders page listed programs and invited founders to join interest lists until applications open. No application deadline was published.",
       "deadlineKind": "none",
       "deadline": null,
-      "deadlineLabel": "Applications closed; next cycle date not announced",
-      "cycle": "MassChallenge says new Challenge Program cycles open through the year. The last checked Challenge Cycle closed November 16, 2026.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "No-equity statement and closed application status checked on official MassChallenge pages.",
+      "deadlineLabel": "Next cycle TBA. The founders page asks applicants to join an interest list and be notified when applications open.",
+      "cycle": "MassChallenge says it runs multiple Challenge Program cycles each year. The January 2, 2027 founders page did not publish an open application deadline.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "No-equity statement and interest-list status checked on the official MassChallenge founders page on January 2, 2027.",
       "listed": true
     },
     {
@@ -614,8 +616,8 @@
       "deadline": null,
       "deadlineLabel": "Retired; no 2026 or 2027 contest announced",
       "cycle": "FedEx says the Small Business Grants Program supported businesses for twelve years, starting in 2012 and continuing through 2024.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Retired status checked on FedEx's official small business grants page.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Retired status checked on FedEx's official small business grants page on January 2, 2027.",
       "listed": true
     },
     {
@@ -639,7 +641,7 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "January 4, 2027, 11:59 PM ET",
       "cycle": "Applications close January 4, 2027 at 11:59 PM ET. Winners are notified January 15, 2027. Builds are completed by March 31, 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Award, eligibility, and January 4, 2027, 11:59 PM New York time deadline checked on the official NBLK grant page on December 28, 2026.",
       "listed": true
     },
@@ -664,8 +666,8 @@
       "deadlineTimezone": "America/Phoenix",
       "deadlineLabel": "January 19, 2027, 11:59 PM MST",
       "cycle": "Applications close January 19, 2027 at 11:59 PM MST. The live showcase is April 2, 2027 in Tucson.",
-      "lastVerified": "2026-12-20",
-      "sourceNote": "Prize pool, tracks, Arizona eligibility, and official program page checked on TENWEST. Application close time and April 2, 2027 showcase checked on the TENWEST IdeaFunding announcement and application form.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "January 19, 2027, 11:59 PM MST deadline checked on the official TENWEST IdeaFunding announcement on January 2, 2027.",
       "listed": true
     },
     {
@@ -687,7 +689,7 @@
       "deadline": "2027-01-22",
       "deadlineLabel": "January 22, 2027",
       "cycle": "Applications are due January 22, 2027. The official notice does not publish a clock time.",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Award cap, total pool, match, eligibility, and January 22, 2027 deadline checked on the official Colorado Department of Agriculture notice.",
       "listed": true
     },
@@ -711,7 +713,7 @@
       "deadline": "2027-03-19",
       "deadlineLabel": "March 19, 2027, or until funds are fully committed",
       "cycle": "The application period closes March 19, 2027, or when funds are fully committed. Eligible project work must fall between July 1, 2026 and June 30, 2027.",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Reimbursement range, award caps, eligibility, project window, and March 19, 2027 close date checked on the official PA DEP program page.",
       "listed": true
     },
@@ -732,7 +734,7 @@
       "deadline": null,
       "deadlineLabel": "Rolling; applications reviewed within about 1 week",
       "cycle": "Applications are reviewed on a rolling basis. ElevenLabs says applicants hear back within about one week.",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Credit amount, stated value, eligibility, and rolling review checked on the official ElevenLabs Grants page.",
       "listed": true
     },
@@ -757,7 +759,7 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "Part 1 due January 15, 2027 at 5:00 PM ET",
       "cycle": "Applications opened December 7, 2026 and are reviewed as they arrive. Part 1 is due January 15, 2027 at 5:00 PM ET. The next info session is Wednesday, January 13, 2027 at 12:00 PM ET.",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Fund size, tracks, equity terms, eligibility, Part 1 deadline, and info-session time checked on the official Delaware Rural Health Challenge page.",
       "listed": true
     },
@@ -780,7 +782,7 @@
       "deadline": null,
       "deadlineLabel": "Rolling; no fixed deadline",
       "cycle": "Applications are accepted on a rolling basis. PostHog does not publish a fixed close date.",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Credit amount, partner perks, eligibility, exclusions, and rolling admission checked on the official PostHog for Startups page.",
       "listed": true
     },
@@ -801,7 +803,7 @@
       "deadline": null,
       "deadlineLabel": "Rolling; no fixed deadline",
       "cycle": "Applications are accepted on a rolling basis. Mixpanel does not publish a fixed close date.",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Startup Plan value, included usage, and rolling offer checked on the official Mixpanel for Startups page. Eligibility uses only the verified company-age, funding, prior-plan, data-start, and BAA details supplied for this catalog check.",
       "listed": true
     },
@@ -824,7 +826,7 @@
       "deadline": null,
       "deadlineLabel": "Rolling / monthly chapter reviews; each autonomous chapter awards monthly",
       "cycle": "Each fully autonomous chapter supports projects through micro-grants, usually given out monthly.",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Award amount, no-strings terms, chapter model, and monthly cadence checked on the official Awesome Foundation about page.",
       "listed": true
     },
@@ -846,10 +848,10 @@
       "summary": "Equity-free startup grant competition. The 2026 cycle is closed. The official page offers a 2027 Application Reminder.",
       "deadlineKind": "none",
       "deadline": null,
-      "deadlineLabel": "Upcoming; 2026 cycle closed; 2027 Application Reminder open on official page",
+      "deadlineLabel": "Next cycle TBA. Applications for the 2026 Startup Competition are closed. The official page offers a 2027 Application Reminder and does not publish a 2027 deadline.",
       "cycle": "The 2026 application window closed March 31. The official page says applications for the 2026 Startup Competition are now closed and invites founders to request a 2027 application reminder.",
-      "lastVerified": "2026-12-28",
-      "sourceNote": "Award amounts, eligibility, closed 2026 status, and 2027 reminder checked on the official Arch Grants Startup Competition page on December 28, 2026.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Closed 2026 status and unpublished 2027 deadline checked on the official Arch Grants Startup Competition page on January 2, 2027.",
       "listed": true
     },
     {
@@ -874,7 +876,7 @@
       "deadlineTimezone": "America/Chicago",
       "deadlineLabel": "January 15, 2027 at noon; the award timeline states noon CST",
       "cycle": "The application opened December 1, 2026. The official deadline is January 15, 2027 at noon, and the award timeline states noon CST. Recipients are announced in late March 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Award maximum, match, eligibility, opening date, and January 15, 2027 noon deadline checked on the official Choose Iowa Value-Added Grants page.",
       "listed": true
     },
@@ -900,7 +902,7 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "January 20, 2027, by 5:00 PM ET",
       "cycle": "The NASA program schedule lists Appendix 2027A SBIR Phase I as open 12/7/26 and closing 1/20/27, with selection announcement in April 2027. The Appendix 27A solicitation says proposals are due January 20, 2027, by 5:00 PM ET.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Schedule dates checked on the official NASA SBIR/STTR page. Award amount checked on the official NASA Phase I page. The 5:00 PM ET due time checked in the official Appendix 27A solicitation.",
       "listed": true
     },
@@ -925,7 +927,7 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "Applications accepted from January 4 to January 29, 2027 at 1 p.m. ET",
       "cycle": "The official page says Therapeutics applications will be accepted from January 4 to January 29, 2027 at 1 p.m. ET. Award notification is listed for April 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Application window, award range, and eligibility checked on the official MLSC Access and Accelerate Grant page.",
       "listed": true
     },
@@ -951,7 +953,7 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "February 1, 2027, at 5:00 PM; also stated as Monday, February 1st at 5 pm ET",
       "cycle": "Applications opened November 2, 2026. The official deadline is February 1, 2027, at 5:00 PM. Grant decisions are announced in May 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Award amount, eligibility, open status, and February 1, 2027 deadline checked on the official CitizensNYC Neighborhood Business Grants page.",
       "listed": true
     },
@@ -977,7 +979,7 @@
       "deadlineTimezone": "America/Chicago",
       "deadlineLabel": "February 28, 2027, 11:59 p.m. CST",
       "cycle": "The official FAQ says applications close at 11:59 p.m. CST on February 28, 2027. Microsoft's startup blog says applications are open through February 28, 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Deadline, eligibility, Azure requirements, and prizes checked on the official Imagine Cup FAQ and Microsoft for Startups blog.",
       "listed": true
     },
@@ -1001,7 +1003,7 @@
       "deadline": "2027-01-15",
       "deadlineLabel": "January 15, 2027; the official page says applications are accepted November 16, 2026 through January 15, 2027 and does not state a clock time",
       "cycle": "Cohort 4 applications are accepted November 16, 2026 through January 15, 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Award amount, eligibility, match, and January 15, 2027 close date checked on the official Fairfax County Founders Fund page.",
       "listed": true
     },
@@ -1027,8 +1029,82 @@
       "deadlineTimezone": "America/New_York",
       "deadlineLabel": "January 15, 2027, 11:59 PM ET",
       "cycle": "Submissions are accepted from December 1, 2026 to January 15, 2027. The official page says to submit by 11:59 PM ET on January 15, 2027. Stage 1 finalists are announced in May 2027.",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2027-01-02",
       "sourceNote": "Prize amounts, eligibility, submission window, and 11:59 PM ET deadline checked on the official NIH challenge page.",
+      "listed": true
+    },
+    {
+      "slug": "nc-idea-spring-2027",
+      "name": "NC IDEA Spring 2027 Grants",
+      "organizer": "NC IDEA",
+      "officialUrl": "https://ncidea.org/spring-2027-grant-cycle/",
+      "rulesUrl": "https://ncidea.org/nc-idea-micro/",
+      "type": "grant",
+      "status": "upcoming",
+      "awardLabel": "MICRO: $10,000. SEED: $50,000. Applicants may apply for either, not both, in the same cycle.",
+      "awardMax": 50000,
+      "valueTier": "25k-100k",
+      "eligibility": [
+        "bootstrapped",
+        "state-local"
+      ],
+      "eligibilitySummary": "North Carolina companies. MICRO is for startups validating assumptions and developing a business model. SEED is for early-stage companies with a proven concept. Companies headquartered in and conducting a majority of operations in North Carolina. At least one founder must live in North Carolina.",
+      "summary": "Spring 2027 NC IDEA grants for North Carolina startups. Applications open January 25, 2027 and are due February 22, 2027 at 5:00 PM ET.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-02-22",
+      "deadlineTime": "17:00",
+      "deadlineTimezone": "America/New_York",
+      "deadlineLabel": "February 22, 2027, 5:00 PM ET. Applications open January 25, 2027.",
+      "cycle": "The official Spring 2027 cycle page says applications are due February 22 at 5:00 PM ET. The MICRO page says the application opens January 25 and must be submitted by 5:00 pm EST.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Award amounts, North Carolina eligibility, January 25 open date, and February 22, 2027 deadline checked on official NC IDEA pages.",
+      "listed": true
+    },
+    {
+      "slug": "illinois-agtech-groundbreaking-pitch",
+      "name": "Groundbreaking: Illinois Ag Innovation Pitch Competition",
+      "organizer": "University of Illinois Research Park",
+      "officialUrl": "https://researchpark.illinois.edu/research-park-launches-groundbreaking-pitch-competition/",
+      "type": "pitch",
+      "status": "open",
+      "awardLabel": "$10,000 prize",
+      "awardMax": 10000,
+      "valueTier": "5k-25k",
+      "eligibility": [
+        "state-local"
+      ],
+      "eligibilitySummary": "Illinois-based AgTech startups building technologies that improve agricultural productivity, profitability, efficiency, or sustainability.",
+      "summary": "Pitch competition for Illinois AgTech startups. Finalists pitch at the AgTech Summit on March 9, 2027 in Champaign.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-01-29",
+      "deadlineLabel": "January 29, 2027; the official announcement says applications are open through Friday, Jan. 29, 2027 and does not state a clock time",
+      "cycle": "Applications are open through January 29, 2027. Finalists will be notified February 9 and will pitch on March 9, 2027.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Prize, eligibility, and January 29, 2027 deadline checked on the official University of Illinois Research Park announcement.",
+      "listed": true
+    },
+    {
+      "slug": "escalon-accel-grant-2027",
+      "name": "City of Escalon Accel Grants 2027",
+      "organizer": "City of Escalon, California",
+      "officialUrl": "https://www.escalon.gov/1291/Accel-Grant",
+      "type": "grant",
+      "status": "open",
+      "awardLabel": "Award amount varies; the official page says amounts depend on eligibility, readiness, available funding, and the proposed investment. In 2026 the city awarded $60,000 to nine businesses.",
+      "awardMax": null,
+      "valueTier": "varies",
+      "eligibility": [
+        "us-small-business",
+        "state-local"
+      ],
+      "eligibilitySummary": "Entrepreneurs launching a new business, early-stage businesses, existing businesses planning an expansion, home-based businesses, micro-enterprises, and veteran-owned businesses investing in Escalon. Applicants must meet the Accel Grant Policy.",
+      "summary": "City of Escalon grant for launching or expanding a local business. The official page does not publish a fixed 2027 award amount.",
+      "deadlineKind": "fixed",
+      "deadline": "2027-02-05",
+      "deadlineLabel": "February 5, 2027; the official page does not state a clock time",
+      "cycle": "Applications opened December 18, 2026. The application deadline is February 5, 2027. Committee review is February 22, 2027.",
+      "lastVerified": "2027-01-02",
+      "sourceNote": "Open status, eligibility, and February 5, 2027 deadline checked on the official City of Escalon Accel Grant page. A fixed 2027 award amount was not published.",
       "listed": true
     }
   ]
