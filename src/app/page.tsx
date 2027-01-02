@@ -46,6 +46,7 @@ export default function HomePage() {
         </p>
         <div className="hero-links">
           <Link href="/deadlines/closing-this-week">Closing this week</Link>
+          <Link href="/deadlines/january-march-2027">January–March 2027 deadlines</Link>
           <Link href="/eligibility/bootstrapped">No VC required</Link>
           <Link href="/type/non-dilutive-grant">Grants</Link>
           <Link href="/type/startup-credits">Startup credits</Link>

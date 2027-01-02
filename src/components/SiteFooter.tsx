@@ -21,6 +21,7 @@ export function SiteFooter() {
           <div>
             <p className="footer-label">Browse</p>
             <Link href="/deadlines/closing-this-month">Closing this month</Link>
+            <Link href="/deadlines/january-march-2027">January–March 2027</Link>
             <Link href="/deadlines/rolling">Rolling programs</Link>
             <Link href="/eligibility/bootstrapped">Bootstrapped-friendly</Link>
             <Link href="/about">How listings are verified</Link>

@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/about`, lastModified: now },
     { url: `${base}/submit`, lastModified: now },
     { url: `${base}/sponsor`, lastModified: now },
+    { url: `${base}/deadlines/january-march-2027`, lastModified: now },
     ...Object.keys(TYPE_SLUGS).map((type) => ({ url: `${base}/type/${type}`, lastModified: now })),
     ...Object.keys(ELIGIBILITY_SLUGS).map((tag) => ({ url: `${base}/eligibility/${tag}`, lastModified: now })),
     ...Object.keys(DEADLINE_VIEWS).map((status) => ({ url: `${base}/deadlines/${status}`, lastModified: now })),
